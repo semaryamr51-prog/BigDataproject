@@ -1,0 +1,23 @@
+
+	Welch Two Sample t-test
+
+data:  LeadTime by IsCanceled
+t = -85.493, df = 56790, p-value < 2.2e-16
+alternative hypothesis: true difference in means between group 0 and group 1 is not equal to 0
+95 percent confidence interval:
+ -70.43674 -67.27948
+sample estimates:
+mean in group 0 mean in group 1 
+       81.89389       150.75200 
+
+
+	Pearson's Chi-squared test
+
+data:  tab
+X-squared = 20952, df = 2, p-value < 2.2e-16
+
+  IsCanceled  LeadTime
+1          0  81.89389
+2          1 150.75200
+[1] 68.85811
+[1] 0.518962
